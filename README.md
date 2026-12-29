@@ -7,9 +7,9 @@ Business performance dashboard for an agricultural business selling lucerne, egg
 **Data:** 218 paid orders, cancelled orders excluded
 
 ## Dashboard
-![Sales Dashboard](dashboard.png)
+![Sales Dashboard](1a74d3cb-dbde-4728-9d27-0188d9de5262.jpeg)
 
-[View Full Report PDF](Robyn-Sunrise-Sales-Analysis.pdf)
+[View Full Report PDF](Robyn-Sunrise-Sales-Analysis.pdf.pdf)
 
 ## Key Results
 - **Paid Revenue:** R498,944
